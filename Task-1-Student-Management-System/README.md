@@ -1,14 +1,24 @@
-# Task 1 - Student Management System
+# Student Management System
 
-A Java console-based application to manage student records.
+## Task 1 - Java Development Internship
 
-## Features
+### Description
+A console-based Java application to manage student records.
+
+### Features
 - Add Student
-- View All Students
+- View Students
 - Search Student by ID
 
-## Technologies
+### Technologies Used
 - Core Java
-- OOP
+- OOP Concepts
 - ArrayList
 - Scanner
+
+### Concepts Learned
+- Classes and Objects
+- Encapsulation
+- Constructors
+- Collections Framework
+- Loops and Conditional Statements
